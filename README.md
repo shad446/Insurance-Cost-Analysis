@@ -2,6 +2,10 @@
 
 An end-to-end data analytics project exploring the factors associated with medical insurance charges using Python, statistical analysis, data visualization, and an interactive Streamlit dashboard.
 
+##Live Dashboard
+
+https://insurance-cost-analysis-dloesvyvossvq5awv2mmtx.streamlit.app/
+
 ## Project Overview
 
 This project analyzes customer insurance data to identify patterns in insurance charges and explore how factors such as age, BMI, smoking status, gender, number of children, and region relate to insurance costs.

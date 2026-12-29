@@ -1,0 +1,84 @@
+=================================================================
+INSURANCE COST ANALYSIS
+BUSINESS INSIGHTS & RECOMMENDATIONS REPORT
+=================================================================
+
+1. GENERAL BUSINESS OVERVIEW
+-----------------------------------------------------------------
+Total customers: 1,337
+Total recorded insurance charges: $17,754,185.43
+Average insurance charges: $13,279.12
+Median insurance charges: $9,386.16
+Average customer age: 39.22
+Average customer BMI: 30.66
+
+2. SMOKING IMPACT
+-----------------------------------------------------------------
+Smokers: 274
+Non-smokers: 1,063
+Average smoker charges: $32,050.23
+Average non-smoker charges: $8,440.66
+Average charge difference: $23,609.57
+Percentage difference: 279.71%
+
+3. CUSTOMER COST SEGMENTS
+-----------------------------------------------------------------
+Low Cost: 711 customers | 53.18% | Average charges: $5,212.25
+Medium Cost: 353 customers | 26.40% | Average charges: $13,513.71
+High Cost: 273 customers | 20.42% | Average charges: $33,985.11
+
+4. HIGH-COST CUSTOMER ANALYSIS
+-----------------------------------------------------------------
+90th percentile charge threshold: $34,832.74
+Number of high-cost customers: 134
+High-cost customers who smoke: 97.76%
+Average age of high-cost customers: 41.78
+Average BMI of high-cost customers: 35.65
+
+5. AGE-BASED INSIGHTS
+-----------------------------------------------------------------
+Average charges for customers aged 30 or below: $9,415.06
+Average charges for customers aged 50 or above: $17,902.55
+
+6. BMI INSIGHTS
+-----------------------------------------------------------------
+Correlation between BMI and charges: 0.1984
+
+7. REGIONAL INSIGHTS
+-----------------------------------------------------------------
+Highest average charge region: southeast ($14,735.41)
+Lowest average charge region: southwest ($12,346.94)
+southeast: 364 customers | Average charges: $14,735.41
+northeast: 324 customers | Average charges: $13,406.38
+northwest: 324 customers | Average charges: $12,450.84
+southwest: 325 customers | Average charges: $12,346.94
+
+8. GENDER INSIGHTS
+-----------------------------------------------------------------
+female: 662 customers | Average charges: $12,569.58
+male: 675 customers | Average charges: $13,975.00
+
+9. BUSINESS RECOMMENDATIONS
+-----------------------------------------------------------------
+1. Smoking-related cost analysis
+   Smokers have substantially higher average charges. Consider wellness education and smoking-cessation support.
+2. Customer cost segmentation
+   Use low, medium, and high cost segments to organize customer service and financial planning.
+3. High-cost customer review
+   Review the highest-cost customer group to understand patterns and improve cost forecasting.
+4. Age-based financial planning
+   Analyze age-related charge patterns when forecasting insurance costs and designing suitable products.
+5. Regional performance monitoring
+   Investigate regional differences before making pricing or service decisions. Consider customer mix and other factors.
+6. BMI and charges
+   BMI has a measurable association with charges in this dataset. Avoid using BMI alone to make individual pricing decisions.
+
+10. ANALYSIS LIMITATIONS
+-----------------------------------------------------------------
+This dataset contains observational records. Associations do not establish causation.
+Cost segments are based on observed charges and are not medical or clinical risk classifications.
+Business recommendations should be reviewed alongside regulatory, ethical, and customer fairness requirements.
+
+=================================================================
+END OF BUSINESS INSIGHTS REPORT
+=================================================================

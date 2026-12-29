@@ -1,0 +1,13 @@
+Metric,Value
+Average smoker charges,32050.23183153284
+Average non-smoker charges,8440.660306508937
+Smoking charges difference,23609.571525023905
+Smoking percentage difference,279.71237637436496
+Smoking t-statistic,32.7423097372529
+Smoking p-value,6.261720774727631e-103
+BMI correlation,0.19840083122624938
+BMI p-value,2.4680404264514255e-13
+Age correlation,0.29830821250978634
+Age p-value,6.975748762691121e-29
+Smoking difference CI lower,22190.79008570521
+Smoking difference CI upper,25028.3529643426

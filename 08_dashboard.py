@@ -48,9 +48,9 @@ CHART_COLORS = [
 # 3. PROJECT PATHS
 # =========================================================
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent
 
-DATA_FILE = BASE_DIR / "outputs" / "insurance_cleaned.csv"
+DATA_FILE = BASE_DIR / "insurance_cleaned.csv"
 
 # =========================================================
 # 4. LOAD DATA
